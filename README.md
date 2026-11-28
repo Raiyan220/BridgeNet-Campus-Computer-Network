@@ -11,7 +11,12 @@
 
 ## Architecture & Visual Diagrams
 
-### Complete Network Topology
+### Cisco Packet Tracer Workspace (`421_project.pkt`)
+<p align="center">
+  <img src="./screenshots/00_packet_tracer_topology.jpg" alt="Cisco Packet Tracer BridgeNet Campus Topology" width="880" />
+</p>
+
+### Logical & Physical Topology Diagram
 <p align="center">
   <img src="./screenshots/01_network_topology.png" alt="BridgeNet Campus Network Topology" width="880" />
 </p>
