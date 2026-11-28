@@ -1,11 +1,24 @@
-# BridgeNet Campus — CSE 421 Computer Networks Project
+# BridgeNet Campus — Enterprise Campus Network Design
 
-[![Course](https://img.shields.io/badge/Course-CSE%20421%20Computer%20Networks-0A66C2?style=for-the-badge)](https://github.com/Raiyan220/BridgeNet-Campus-CSE421-Computer-Network)
-[![University](https://img.shields.io/badge/BRAC%20University-Cisco%20Packet%20Tracer-6B4FBB?style=for-the-badge)](https://github.com/Raiyan220/BridgeNet-Campus-CSE421-Computer-Network)
+[![Course](https://img.shields.io/badge/Course-CSE%20421%20Computer%20Networks-0A66C2?style=for-the-badge)](https://github.com/Raiyan220/BridgeNet-Campus-Enterprise-Network)
+[![University](https://img.shields.io/badge/BRAC%20University-Cisco%20Packet%20Tracer-6B4FBB?style=for-the-badge)](https://github.com/Raiyan220/BridgeNet-Campus-Enterprise-Network)
 [![Routing](https://img.shields.io/badge/Routing-RIPv2%20%2B%20Static%20%2B%20Floating%20Static-1B8A5A?style=for-the-badge)](./configs/)
 
 > **CSE 421: Computer Networks Course Project — BRAC University**  
 > Complete multi-department enterprise university network (**BridgeNet Campus**) designed and simulated in **Cisco Packet Tracer** ([`421_project.pkt`](./421_project.pkt)) with VLSM subnetting, hybrid RIPv2 + static routing, floating static failover paths, centralized & departmental DHCP, central DNS, dedicated Web servers, and cross-domain Email servers.
+
+---
+
+## Architecture & Visual Diagrams
+
+### Complete Network Topology
+<p align="center">
+  <img src="./screenshots/01_network_topology.png" alt="BridgeNet Campus Network Topology" width="880" />
+</p>
+
+| VLSM Subnet Allocation | Hybrid Routing & Failover (`AD = 5`) |
+| :---: | :---: |
+| ![VLSM Subnet Allocation](./screenshots/02_vlsm_allocation.png) | ![Hybrid Routing and Failover](./screenshots/03_routing_failover.png) |
 
 ---
 
