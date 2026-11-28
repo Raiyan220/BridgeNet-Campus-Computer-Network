@@ -1,7 +1,7 @@
 # BridgeNet Campus — Enterprise Campus Network Design
 
-[![Course](https://img.shields.io/badge/Course-CSE%20421%20Computer%20Networks-0A66C2?style=for-the-badge)](https://github.com/Raiyan220/BridgeNet-Campus-Enterprise-Network)
-[![University](https://img.shields.io/badge/BRAC%20University-Cisco%20Packet%20Tracer-6B4FBB?style=for-the-badge)](https://github.com/Raiyan220/BridgeNet-Campus-Enterprise-Network)
+[![Course](https://img.shields.io/badge/Course-CSE%20421%20Computer%20Networks-0A66C2?style=for-the-badge)](https://github.com/Raiyan220/BridgeNet-Campus-Computer-Network)
+[![University](https://img.shields.io/badge/BRAC%20University-Cisco%20Packet%20Tracer-6B4FBB?style=for-the-badge)](https://github.com/Raiyan220/BridgeNet-Campus-Computer-Network)
 [![Routing](https://img.shields.io/badge/Routing-RIPv2%20%2B%20Static%20%2B%20Floating%20Static-1B8A5A?style=for-the-badge)](./configs/)
 
 > **CSE 421: Computer Networks Course Project — BRAC University**  
